@@ -43,7 +43,6 @@ enum Commands {
         /// Save the JSON-encoded TD quote to a file
         #[arg(short, long = "save", default_value = "false")]
         save: bool,
-
         /// Hex-encoded data to bind into the TDX REPORTDATA field (max 64 bytes; shorter inputs are zero-padded)
         #[arg(short = 'r', long = "report-data")]
         report_data: Option<String>,
